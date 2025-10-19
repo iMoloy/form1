@@ -1,0 +1,49 @@
+body {
+  background-color: teal;
+}
+
+* {
+  box-sizing: border-box;
+  font-family: Poppins;
+}
+
+.container {
+  margin: auto;
+  width: 50%;
+  padding: 16px;
+  background-color: aliceblue;
+  box-shadow: 20px 20px 20px 0px rgb(0, 0, 0.7);
+}
+
+#n,
+#psw,
+#cpsw {
+  width: 100%;
+  padding: 15px;
+  margin: 5px 0 22px 0;
+  display: inline;
+  border: none;
+  background: whitesmoke;
+}
+
+#n:focus,
+#psw:focus,
+#cpsw:focus {
+  background-color: #ddd;
+  outline: none;
+}
+
+.registerbtn {
+  background-color: teal;
+  color: antiquewhite;
+  padding: 16px;
+  border: none;
+  cursor: pointer;
+  width: 100%;
+  margin: auto;
+  opacity: 0.8;
+}
+
+.registerbtn:hover {
+  opacity: 1;
+}
